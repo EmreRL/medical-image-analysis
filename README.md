@@ -173,7 +173,7 @@ Diğer fraksiyonlarda 150 epoch sonunda hiçbir yöntem eşiği geçemedi.
 
 Notebook 03 çalıştırıldığında `results/figures/` klasörüne toplam 24 görsel kaydedildi:
 
-| Gorsel | Icerik |
+| Görsel | İçerik |
 |---|---|
 | `main_comparison.png` | Üç yöntemin Dice ve yakınsama hızı karşılaştırması |
 | `three_way_comparison.png` | Her fraksiyonda epoch bazlı Dice eğrileri (3 yöntem) |
@@ -188,7 +188,7 @@ Notebook 03 çalıştırıldığında `results/figures/` klasörüne toplam 24 g
 
 ---
 
-## Proje Yapisi
+## Proje Yapısı
 
 ```
 deep_learning/
@@ -217,7 +217,7 @@ deep_learning/
 
 ---
 
-## Nasil Calistirilir
+## Nasıl Çalıştırılır
 
 Tüm deneyler Google Colab üzerinde Tesla T4 GPU ile çalıştırıldı. Veri ve checkpointler Google Drive'da tutuluyor.
 
@@ -233,7 +233,7 @@ pip install torch torchvision matplotlib seaborn pyyaml Pillow tqdm
 
 ---
 
-## Kisaca
+## Kısaca
 
 Bu proje, popülasyon tabanlı arama fikrinin az etiketli tıbbi segmentasyona uygulanabileceğini gösteriyor. Özellikle %10 etiket oranında, yani 80 görüntüyle, klasik tek model yaklaşımına kıyasla belirgin bir kazanım elde ettik. Yeniden başlatma mekanizması bu deneyde hiç devreye girmedi ama bunun nedeni muhtemelen eşik parametrelerinin çok toleranslı seçilmesi; biraz daha sıkılaştırılmış bir ayarla farklı sonuçlar görmek mümkün olabilir.
 
