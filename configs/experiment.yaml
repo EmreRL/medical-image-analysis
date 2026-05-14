@@ -1,0 +1,35 @@
+data:
+  root: "/content/drive/MyDrive/parallel_search/kvasir-seg"
+  image_size: 256
+  batch_size: 8
+  num_workers: 2
+  val_fraction: 0.2
+  label_fractions: [0.01, 0.05, 0.10, 1.00]
+
+model:
+  in_channels: 3
+  features: [16, 32, 64, 128]
+  seeds: [42, 123, 7]
+
+training:
+  base_lr: 1.0e-4
+  warmup_epochs: 10
+  max_epochs: 150
+  blend_alpha: 0.10
+  beta: 1.0
+  threshold: 0.75
+  patience: 5
+
+restart:
+  stagnation_window: 7
+  stagnation_eps: 0.005
+  sigma_base: 1.0e-3
+  restart_cooldown: 10
+
+paths:
+  metrics_parallel:  "results/metrics_parallel.csv"
+  metrics_baseline:  "results/metrics_baseline.csv"
+  metrics_restart:   "results/metrics_restart.csv"
+  restart_events:    "results/restart_events.csv"
+  checkpoints:       "results/checkpoints"
+  figures:           "results/figures"
